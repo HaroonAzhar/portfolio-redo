@@ -1,5 +1,5 @@
 import React from 'react';
-import CV from '../../assets/Resume-Haroon_new.pdf';
+import CV from '../../assets/Haroon-Resume_new.pdf';
 
 const CTA = () => {
   return (
