@@ -40,8 +40,8 @@ const Contact = () => {
           <article className="contact__option">
             <MdOutlineEmail className="contact__option-icon" />
             <h4>Email</h4>
-            <h5>haroon1azhar@gmail.com</h5>
-            <a href="mailto:haroon1azhar@gmail.com">Send a message</a>
+            <h5>haroonazhark@gmail.com</h5>
+            <a href="mailto:haroonazhark@gmail.com">Send a message</a>
           </article>
         </div>
         {/* <form ref={formRef} onSubmit={handleSubmit}> */}

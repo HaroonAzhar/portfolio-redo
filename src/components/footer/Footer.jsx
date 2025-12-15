@@ -16,7 +16,7 @@ const Footer = () => {
         <li><a href="#contact">Contact</a></li>
       </ul>
       <div className="footer__socials">
-      <a href="https://www.linkedin.com/in/haroon-azhar-khan-01601a11a/s" target="_blank" rel="noreferrer" ><BsLinkedin /></a>
+      <a href="https://www.linkedin.com/in/haroon-azhar-khan-a67615326/" target="_blank" rel="noreferrer" ><BsLinkedin /></a>
       <a href="https://github.com/HaroonAzhar" target="_blank" rel="noreferrer" ><FaGithub /></a>
       <a href="https://stackoverflow.com/users/11085329/haroon-azhar-khan" target="_blank" rel="noreferrer" ><FaStackOverflow /></a>
       </div>
